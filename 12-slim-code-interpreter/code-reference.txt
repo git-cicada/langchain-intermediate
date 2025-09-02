@@ -1,0 +1,12 @@
+langchain
+langchainhub
+langchain-openai
+langchain-experimental
+qrcode
+
+- We will give power to llm to execute the code 
+
+pipenv install langchain langchainhub 
+
+CODE BASE: https://github.com/git-cicada/my-slim-code-interpreter
+

@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+python-dotenv = "*"
+litellm = "*"
+langchain = "*"
+langchain-community = "*"
+langchain-ollama = "*"
+tweepy = "*"
+flask = "*"
+langchain-openai = "*"
+langchain-pinecone = "*"
+faiss-cpu = "*"
+pypdf = "*"
+langchain-tavily = "*"
+langgraph = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
